@@ -1,6 +1,6 @@
 # 🎖 Awards
 
-- *2024* Excellent Prize of the President Scholarship, ICT, CAS
+- *2024* Director's Excellent Award, ICT, CAS
 - *2023* The First Prize Scholarship, ICT, CAS
 - *2022, 2023* Outstanding Student Leader, ICT, CAS
 - *2022, 2023, 2024* Merit Student, ICT, CAS

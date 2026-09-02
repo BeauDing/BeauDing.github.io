@@ -1,6 +1,6 @@
 # 🎖 Awards
 
-- *2026* Research Tuition Scholarship, City University of Hong Kong
+- *2026* Research Tuition Scholarship, CityUHK
 - *2024* Director's Excellent Award, ICT, CAS
 - *2023* The First Prize Scholarship, ICT, CAS
 - *2022, 2023* Outstanding Student Leader, ICT, CAS
